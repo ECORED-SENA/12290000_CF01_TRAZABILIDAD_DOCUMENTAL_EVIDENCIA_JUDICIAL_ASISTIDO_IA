@@ -1,17 +1,43 @@
 @use 'variables' as *
+
+@media screen
+  .curso [data-aos="fade-up"]:not(.aos-animate)
+    transform: translateY(12px)
+
+@media screen and (prefers-reduced-motion: no-preference)
+  html .curso
+    --desplazamiento-titulo: 24px
+    @media (min-width: $bp-min-md)
+      --desplazamiento-titulo: 48px
+
+    [data-aos="fade-left"]:not(.aos-animate),
+    [data-aos="fade"]:not(.aos-animate) :is(h2, h3)
+      transform: translateX(var(--desplazamiento-titulo))
+
+    // El texto se hace legible antes de terminar el desplazamiento.
+    [data-aos="fade-left"].aos-init, [data-aos="fade"] :is(h2, h3)
+      transition: opacity .3s ease-out, transform .65s cubic-bezier(.32, .05, .2, 1)
+
+@media (prefers-reduced-motion: reduce)
+  html:not(.no-js) .curso [data-aos]
+    opacity: 1
+    transform: none
+    transition: none
+    pointer-events: auto
+
 .banner-principal-decorativo
   &-1
     animation: float1 2.8s ease-in-out infinite alternate
     position: absolute
     top: 68%
     left: -10%
-    width: 20%
+    width: 24%
   &-2
     animation: float1 2.5s ease-in-out infinite alternate
     position: absolute
     top: 30%
     right: 10%
-    width: 20%
+    width: 24%
 
 @keyframes float1
   0%
@@ -40,6 +66,9 @@
 @media screen and (max-width: $bp-max-md)
   .mb-cus
     margin-bottom: 2em !important
+  .banner-principal__row
+    background-color: rgba(#F2EEE1, .75)
+    border-radius: inherit
   .col-lg-7.col-xxl-5.ps-4.ps-sm-5.py-4.py-sm-5.banner-principal__info
     width: 90% !important
 
@@ -52,3 +81,184 @@
 @media screen and (max-width: $bp-min-sm)
   .mb-cus
     margin-bottom: 2em !important
+
+
+.bg
+  &-right
+    background-color: #F2EDE0
+    border-radius: 15px
+    @media (min-width: $bp-min-lg)
+      background-image: url('../assets/curso/temas/fondo_01.svg')
+      background-repeat: no-repeat
+      background-size: cover
+      background-position: 55% bottom
+
+// Contenidos del expediente EJ-047
+.expediente
+  .ilustracion-banner
+    max-width: 393px
+  .bg-izquierda
+    background-image: none
+    @media (min-width: $bp-min-lg)
+      position: relative
+      isolation: isolate
+      &::before
+        content: ''
+        position: absolute
+        inset: 0
+        z-index: -1
+        border-radius: inherit
+        background: url('../assets/curso/temas/fondo_01.svg') 55% bottom / cover no-repeat
+        transform: scaleX(-1)
+
+  .icono-tema
+    width: 86px
+  .icono-lectura, .aviso .icono-tema
+    width: 105px
+  .foto-tema
+    height: 100%
+    object-fit: cover
+  .flex-column > :last-child, .row > .col > p:last-child
+    margin-bottom: 0 !important
+  .flex-column > .rounded-3, .aviso
+    flex: 1
+    display: flex
+    align-items: center
+    > .row
+      flex: 1
+  .aviso
+    min-height: 160px
+    border-radius: 0
+
+  .fondo-azul
+    background-color: $color-acento-contenido
+    &, h4, p, strong
+      color: $white
+  .fondo-rosa
+    background-color: #e3d6ce
+  .fondo-arena
+    background-color: $color-primario
+  .fondo-celeste
+    background-color: $color-adicional-1
+  .fondo-gris
+    background-color: #cfd6dc
+  .fondo-claro
+    background-color: #e6edf2
+
+  .titulo-tercero
+    margin-top: 4rem
+    padding: .5rem .8rem .5rem 4.5rem
+    width: fit-content
+    position: relative
+    border-radius: 6px
+    background-color: $color-acento-contenido
+    color: $white
+    img
+      position: absolute
+      width: 54px
+      bottom: 0
+      left: 10px
+
+  .tabla-a
+    table
+      border-bottom: 2px solid $color-acento-contenido
+    thead
+      background-color: $color-acento-contenido
+      color: $white
+      border-top: none
+      border-bottom: 3px solid $color-acento-botones
+    th, td
+      border: none
+      padding: 1rem
+      font-size: 1rem
+      line-height: 1.5
+      overflow-wrap: anywhere
+    tbody
+      tr:nth-child(even)
+        background-color: $color-sistema-h
+      tr + tr
+        border-top: 1px solid $color-sistema-f
+      td + td, th + td
+        border-left: 1px solid $color-sistema-d
+  #tabla-1 + .tabla-a th:first-child
+    width: 8%
+  #tabla-1 + .tabla-a th:nth-child(4)
+    width: 14%
+  #tabla-21 + .tabla-a th:first-child
+    width: 10%
+  figcaption
+    font-weight: normal
+    background-color: $color-sistema-h
+  .diagrama
+    max-width: 24rem
+    @media (min-width: $bp-min-xl)
+      max-width: 1120px
+  #tabla-1 + .tabla-a, #tabla-20 + .tabla-a, #tabla-21 + .tabla-a
+    table
+      min-width: 860px
+
+  .franja
+    margin-inline: -1.5rem
+    padding-inline: 1.5rem
+    @media (min-width: $bp-min-md)
+      margin-inline: -3rem
+      padding-inline: 3rem
+    &-arena
+      background: linear-gradient($white, #f2ede0 28%, #f2ede0 72%, $white)
+    &-gris
+      background: linear-gradient($white, #e7eaed 28%, #e7eaed 72%, $white)
+    &-pasos
+      background: url('../assets/curso/portada/fondo-banner-principal.jpg') center / cover
+      .pasos-b
+        background-color: rgba($white, .82)
+        backdrop-filter: blur(10px)
+
+  .acordion
+    .tarjeta
+      border-radius: 10px
+      background-color: $color-adicional-1
+    .acordion__activo
+      background-color: $color-primario
+    .acordion__titulo h3
+      font-size: $h4-font-size
+    .acordion__contenido__item
+      padding-left: 56px
+  .acordion__accion__btn--a, .pasos-b__header__btn--left, .pasos-b__header__btn--right
+    background-color: $color-acento-botones
+    border: none
+  .slyder-f__btn
+    padding: 0 !important
+    i
+      display: grid
+      place-items: center
+      background-color: $color-acento-botones
+      font-size: 1.1rem
+      width: 44px
+      aspect-ratio: 1
+      border-radius: 50%
+  .slyder-f__main .horizontal-scroll
+    margin-inline: 0
+  .slyder-f__slyde
+    padding-block: 1rem
+    > .tarjeta
+      box-shadow: 0 2px 4px rgba($color-sistema-texto, .12), 0 7px 14px -4px rgba($color-sistema-texto, .24)
+  .pasos-b__header__item:not(.pasos-b__header__item--active):not(.pasos-b__header__item--before) .pasos-b__header__item__dot
+    background-color: $white
+  .pasos-b__header .indicador__container
+    transform: translate(-12px, 10px) scale(.65)
+  @media (min-width: $bp-min-lg)
+    .pasos-b__header__item
+      width: 20%
+    .pasos-b__header__item__tittle
+      font-size: 1rem
+  @media (max-width: $bp-max-sm)
+    .slyder-f__btn
+      width: 13%
+    .slyder-f__main
+      width: 74%
+    .titulo-principal
+      align-items: flex-start
+      h1
+        font-size: 1.5rem
+    .acordion .acordion__contenido__item
+      padding-left: 0

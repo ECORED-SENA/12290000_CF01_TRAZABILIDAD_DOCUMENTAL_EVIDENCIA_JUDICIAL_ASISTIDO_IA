@@ -14,7 +14,9 @@ export default {
   name: 'App',
   mounted() {
     this.$aos.init({
-      offset: 100,
+      offset: 40,
+      duration: 400,
+      easing: 'ease-out',
       once: true,
     })
   },
