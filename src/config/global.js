@@ -247,8 +247,7 @@ export default {
     {
       referencia:
         'Congreso de Colombia. (1999). <em>Ley 527 de 1999, por medio de la cual se define y reglamenta el acceso y uso de los mensajes de datos, del comercio electrónico y de las firmas digitales</em>.',
-      link:
-        'https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4276',
+      link: 'https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4276',
     },
     {
       referencia:
@@ -258,14 +257,12 @@ export default {
     {
       referencia:
         'Consejo Superior de la Judicatura. (2019). <em>Instructivo de aplicación de TRD y organización de archivos</em> (I-AGD-01, versión 01). Centro de Documentación Judicial.',
-      link:
-        'https://www.ramajudicial.gov.co/documents/8957139/23136201/I-AGD-01%2BInstructivo%2Baplicacion%2BTRD%2Borganizacion%2Barchivos.pdf/9ddc61c6-6539-4559-bca8-d69996c50ea6',
+      link: 'https://www.ramajudicial.gov.co/documents/8957139/23136201/I-AGD-01%2BInstructivo%2Baplicacion%2BTRD%2Borganizacion%2Barchivos.pdf/9ddc61c6-6539-4559-bca8-d69996c50ea6',
     },
     {
       referencia:
         'Consejo Superior de la Judicatura. (2021). <em>Protocolo para la gestión de documentos electrónicos, digitalización y conformación del expediente</em> (versión 02).',
-      link:
-        'https://www.ramajudicial.gov.co/web/centro-de-documentacion-judicial/gestion-de-documentos-electronicos',
+      link: 'https://www.ramajudicial.gov.co/web/centro-de-documentacion-judicial/gestion-de-documentos-electronicos',
     },
     {
       referencia:
@@ -275,8 +272,7 @@ export default {
     {
       referencia:
         'Consejo Superior de la Judicatura. (2025). <em>Acuerdo PCSJA25-12273 de 2025</em>.',
-      link:
-        'https://actosadministrativos.ramajudicial.gov.co/GetFile.ashx?url=~%2FApp_Data%2FUpload%2F12273.pdf',
+      link: 'https://actosadministrativos.ramajudicial.gov.co/GetFile.ashx?url=~%2FApp_Data%2FUpload%2F12273.pdf',
     },
     {
       referencia:
@@ -286,8 +282,7 @@ export default {
     {
       referencia:
         'Corte Constitucional de Colombia. (2024). <em>Sentencia T-323 de 2024</em> (M. P. Juan Carlos Cortés González).',
-      link:
-        'https://www.corteconstitucional.gov.co/relatoria/2024/T-323-24.htm',
+      link: 'https://www.corteconstitucional.gov.co/relatoria/2024/T-323-24.htm',
     },
     {
       referencia:
