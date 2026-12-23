@@ -1,1 +1,3 @@
-module.exports = 'Ecored Base PKG'
+module.exports =
+ 
+  'Confiabilidad y organización archivística del expediente judicial'

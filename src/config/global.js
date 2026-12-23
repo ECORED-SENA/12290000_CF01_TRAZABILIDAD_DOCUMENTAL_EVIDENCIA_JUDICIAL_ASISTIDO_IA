@@ -1,17 +1,18 @@
 export default {
   global: {
-    Name: 'Nombre del recurso educativo',
-    Description: 'Descripción del RED',
-    imagenBannerPrincipal: '@/assets/curso/portada/banner-principal.svg',
-    fondoBannerPrincipal: '@/assets/curso/portada/fondo-banner-principal.png',
+    Name: 'Confiabilidad y organización archivística del expediente judicial',
+    Description:
+      'Este componente enseña a diagnosticar la confiabilidad de un expediente y a justificar la ubicación de sus piezas. El aprendiz contrasta soportes, índices y registros, aplica instrumentos archivísticos, registra controles pendientes y revisa de forma crítica lo que sugiere la inteligencia artificial',
+    imagenBannerPrincipal: '@/assets/curso/portada/banner-principal.png',
+    fondoBannerPrincipal: '@/assets/curso/portada/fondo-banner-principal.jpg',
     imagenesDecorativasBanner: [
       {
         clases: ['banner-principal-decorativo-1', 'd-none', 'd-lg-block'],
-        imagen: '@/assets/curso/portada/banner-principal-decorativo-1.svg',
+        imagen: '@/assets/curso/portada/Icon_01.png',
       },
       {
         clases: ['banner-principal-decorativo-2', 'd-none', 'd-lg-block'],
-        imagen: '@/assets/curso/portada/banner-principal-decorativo-2.svg',
+        imagen: '@/assets/curso/portada/Icon_02.png',
       },
     ],
   },
