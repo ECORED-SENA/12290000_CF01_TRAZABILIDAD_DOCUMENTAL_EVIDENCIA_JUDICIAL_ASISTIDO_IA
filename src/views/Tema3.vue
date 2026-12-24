@@ -394,6 +394,7 @@
             h4 Error frecuente
             p #[strong Error:] proponer eliminar documentos porque ya cumplieron sus tiempos sin verificar la versión de la TRD ni el cierre del expediente. Consecuencia: pérdida irreversible. Detección: exigir el acto de aprobación y la fecha de cierre. Prevención: toda propuesta de disposición cita instrumento, versión, serie y cómputo.
 
+      h4 Lectura de una TRD y cómputo de la retención
       p(data-aos="fade") Leer una TRD es leer filas, y cada una asocia una serie o subserie con sus tipos documentales, los años de retención en el archivo de gestión y en el central, y la disposición final. La Tabla 20 reproduce un fragmento ficticio solo para practicar la lectura.
 
       .mb-5(data-aos="fade")

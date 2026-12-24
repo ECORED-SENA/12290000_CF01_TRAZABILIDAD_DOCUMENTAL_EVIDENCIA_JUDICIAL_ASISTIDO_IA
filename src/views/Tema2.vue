@@ -595,6 +595,7 @@
         .col-auto.d-none.d-md-block
           img.icono-lectura(src="@/assets/curso/temas/t2/39.svg" alt="")
         .col
+          h4 	Conservar, verificar, cotejar, documentar
           p La ruta propuesta en este componente tiene cinco movimientos. Es un método de trabajo de autoría de este material, útil porque ordena lo que la práctica profesional ya exige, que es no alterar antes de entender y no decidir antes de documentar.
           p.mb-0 La siguiente figura presenta la ruta de verificación y regularización.
 
