@@ -905,7 +905,7 @@
         .col-lg-12
           figure
             .video.tarjeta.overflow-hidden
-              iframe(loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/vdPrCjWJSHo?si=X4NxENRo3LLXAua_" title="La huella digital: comprobar que un archivo no cambió" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+              iframe(loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/YHHe7C-Z2Zk?si=C0mj1z6hHxHSD0yZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
 
       h3.titulo-tercero.d-flex.align-items-center(data-aos="fade-left")
         img(src="@/assets/curso/temas/Icono_Titulo_Tercer_Nivel.png" alt="")

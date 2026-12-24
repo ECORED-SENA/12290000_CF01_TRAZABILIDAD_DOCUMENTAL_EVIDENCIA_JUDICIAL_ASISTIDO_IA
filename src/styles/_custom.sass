@@ -6,17 +6,17 @@
 
 @media screen and (prefers-reduced-motion: no-preference)
   html .curso
-    --desplazamiento-titulo: 24px
-    @media (min-width: $bp-min-md)
-      --desplazamiento-titulo: 48px
+  //--desplazamiento-titulo: 24px
+  @media (min-width: $bp-min-md)
+    //--desplazamiento-titulo: 48px
 
     [data-aos="fade-left"]:not(.aos-animate),
     [data-aos="fade"]:not(.aos-animate) :is(h2, h3)
-      transform: translateX(var(--desplazamiento-titulo))
+    //transform: translateX(var(--desplazamiento-titulo))
 
     // El texto se hace legible antes de terminar el desplazamiento.
     [data-aos="fade-left"].aos-init, [data-aos="fade"] :is(h2, h3)
-      transition: opacity .3s ease-out, transform .65s cubic-bezier(.32, .05, .2, 1)
+    //transition: opacity .3s ease-out, transform .65s cubic-bezier(.32, .05, .2, 1)
 
 @media (prefers-reduced-motion: reduce)
   html:not(.no-js) .curso [data-aos]
@@ -81,7 +81,6 @@
 @media screen and (max-width: $bp-min-sm)
   .mb-cus
     margin-bottom: 2em !important
-
 
 .bg
   &-right
